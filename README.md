@@ -1,2 +1,1 @@
-# xhs_for_AI
-一款用于捕获并且生成最新AI资讯的小红书Agentic workflow
+
